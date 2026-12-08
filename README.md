@@ -1,4 +1,22 @@
-## Hi there 👋
+# Hi, I'm Habiba Akmal! 👋
+
+🎓 Computer Science Student at University of Central Punjab
+
+💻 Interested in Software Development, Web Development & Artificial Intelligence.
+
+🌱 Currently learning and improving my skills in building practical software solutions.
+
+### 🛠️ Technical Skills
+- **Languages:** C++, Python, JavaScript, SQL
+- **Web Development:** HTML, CSS, React
+- **Tools:** Git, GitHub, VS Code, MySQL, Streamlit
+
+### 🎯 Goals
+- Strengthen my software development skills.
+- Build practical projects and contribute to collaborative development.
+- Explore AI and emerging technologies.
+
+
 
 <!--
 **Habiba-akmal/Habiba-Akmal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
